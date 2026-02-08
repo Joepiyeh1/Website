@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>.........</title>
+     <link rel="stylesheet" href="style.css">
+      <link rel="icon" type="image/png" href="logo.png">
+    <script src="javascript.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">info-matica</h1>
+    <nav class="nav">
+      <a href="Index.html">Home</a>
+      <a href="Account.html">Account</a>
+      <a href="Contact.html">Contact</a>
+      <a href="Instellingen.html">Instellingen</a>
+      <a href="Over ons.html">Over ons</a>
+    </nav>
+    <div class="header-buttons">
+      <button id="toggleSticky">Toggle Sticky</button>
+      
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar hide">
+    </aside>
+
+    <main class="mainpage full">
+      <div class="glow g1"></div>
+      <div class="glow g2"></div>
+      <div class="glow g3"></div>
+      <div class="glow g4"></div>
+
+      <div class="hero-card">
+        <h1>Instellingen</h1>
+        <p>Hier kun je instellingen beheren voor de site.</p>
+
+        <div style="margin-top:20px;">
+          <button id="resetQuestionsBtn" class="submit-btn">Reset vraagdata</button>
+        </div>
+
+        
+        <div id="resetConfirm" class="confirm-modal" style="display:none;">
+          <div class="confirm-card">
+            <p>Weet je zeker dat je alle vraagdata wilt verwijderen? Dit kan niet ongedaan gemaakt worden.</p>
+            <div class="confirm-actions">
+              <button id="resetConfirmYes" class="submit-btn">Ja, verwijderen</button>
+              <button id="resetConfirmNo" class="submit-btn">Annuleren</button>
+            </div>
+          </div>
+        </div>
+
+        
+        <div id="toast" class="toast" aria-hidden="true"></div>
+        </div>
+
+        <div style="margin-top:16px; color:rgba(255,255,255,0.85); opacity:0.9;">
+          <p>Deze knop verwijdert lokaal opgeslagen vraagdata (multiple choice en fill-in) en laadt de pagina opnieuw.</p>
+        </div>
+      </div>
+    </main>
+
+    <aside class="sidebar right hide">
+    </aside>
+
+  </div>
+
+  <footer class="footer">
+    © 2026 Luuk Hoekman · Faas de Jong · Jaap van der Werk
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>VSC Installatie</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../javascript.js" defer></script>
+</head>
+
+<body>
+
+    
+<header class="header">
+    <h1 class="logo">Home</h1>
+    <nav class="nav">
+        <a href="../Index.html">Home</a>
+        <a href="../Account.html">Account</a>
+        <a href="../Contact.html">Contact</a>
+        <a href="../Instellingen.html">Instellingen</a>
+        <a href="../Over ons.html">Over ons</a>
+    </nav>
+    <div class="header-buttons">
+        <button id="toggleSticky">Toggle Sticky</button>
+        <button id="toggleFullWidth">Toggle Full Width</button>
+    </div>
+</header>
+
+<div class="layout">
+
+    
+   <aside class="sidebar">
+
+    <div class="accordion">
+        <div class="accordion-header">
+            <span class="arrow">&#9656;</span>
+            <span>Hardware</span>
+        </div>
+        <div class="accordion-content">
+            <div>Moederbord</div>
+            <div>CPU</div>
+            <div>GPU</div>
+            <div>RAM</div>
+            <div>PSU</div>
+        </div>
+    </div>
+
+     <div class="accordion">
+        <div class="accordion-header">
+            <span class="arrow">&#9656;</span>
+            <span><a href="../VSC/VSC_installatie.html">VSC installeren</a></span>
+        </div>
+        <div class="accordion-content">
+            <div><a href="../VSC/VSC_installatie.html">installeren</a></div>
+            <div><a href="VSC_setup.html">setup</a></div>
+        </div>
+    </div>
+
+    <div class="accordion">
+        <div class="accordion-header">
+            <span class="arrow">&#9656;</span>
+            <span><a href="../HTML/HTML_opbouw.html">Leer HTML/CSS</a></span>
+        </div>
+        <div class="accordion-content">
+            <div><a href="../HTML/HTML_opbouw.html">HTML-opbouw</a></div>
+            <div><a href="../HTML/HTML_pagina2.html">HTML-structuur</a></div>
+            <div><a href="../HTML/HTML_pagina3.html">HTML-betekenis</a></div>
+            <div><a href="../HTML/opdracht1.html">HTML-opdrachten</a></div>
+        </div>
+    </div>
+
+</aside>
+
+
+
+
+
+    <main class="mainpage">
+        <div class="glow g1"></div>
+        <div class="glow g2"></div>
+        <div class="glow g3"></div>
+        <div class="glow g4"></div>
+
+        <div class="hero-card">
+
+
+
+<h2>Wat is HTML?</h2>
+<p>
+HTML staat voor <strong>HyperText Markup Language</strong>. 
+Het is de basis van elke website en bepaalt de <em>structuur</em> van een pagina. 
+Met HTML geef je aan waar koppen, paragrafen, lijsten, links, afbeeldingen en andere elementen op een pagina horen te staan.
+</p>
+<h2>De basisstructuur van een HTML-pagina</h2>
+<p>Elke HTML-pagina volgt een vaste structuur:</p>
+
+<img src="../afbeeldingen/Code_voorbeeld.png" alt="" width="500">
+
+<h3>Uitleg van de onderdelen</h3>
+<ul>
+    <li><strong>&lt;!DOCTYPE html&gt;</strong>: Geeft aan dat het HTML5 is.</li>
+    <li><strong>&lt;html&gt;</strong>: Begin en einde van de HTML-pagina.</li>
+    <li><strong>&lt;head&gt;</strong>: Bevat informatie over de pagina, zoals de titel en codering.</li>
+    <li><strong>&lt;meta charset="UTF-8"&gt;</strong>: Zorgt dat alle letters en speciale tekens correct worden weergegeven.</li>
+    <li><strong>&lt;title&gt;</strong>: De titel die in het browser-tabblad verschijnt.</li>
+    <li><strong>&lt;body&gt;</strong>: Alles wat zichtbaar is op de pagina.</li>
+    <li><strong>&lt;h1&gt; tot &lt;h6&gt;</strong>: Koppen van groot naar klein.</li>
+    <li><strong>&lt;p&gt;</strong>: Paragrafen met tekst.</li>
+</ul>
+
+<h2>Belangrijkste HTML-elementen</h2>
+
+<h3>Koppen</h3>
+<p>Koppen worden gebruikt om structuur en hiërarchie aan te brengen.</p>
+<pre>
+&lt;h1&gt;Grootste kop&lt;/h1&gt;
+&lt;h2&gt;Tweede niveau&lt;/h2&gt;
+&lt;h3&gt;Derde niveau&lt;/h3&gt;
+</pre>
+
+<p>Scroll naarboven om het te zien, de titel heeft een andere grootte dan de rest van de tekst.</p>
+<h3>Paragrafen</h3>
+<p>Een paragraaf tekst maak je met &lt;p&gt;:</p>
+<pre>
+&lt;p&gt;Dit is een paragraaf tekst.&lt;/p&gt;
+</pre>
+
+<h3>Lijsten</h3>
+<p>Je kunt genummerde en ongeordende lijsten maken:</p>
+
+<p>Ongeordend (bullet points):</p>
+<pre>
+&lt;ul&gt;
+    &lt;li&gt;Eerste punt&lt;/li&gt;
+    &lt;li&gt;Tweede punt&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+
+<p>Genummerd:</p>
+<pre>
+&lt;ol&gt;
+    &lt;li&gt;Eerste punt&lt;/li&gt;
+    &lt;li&gt;Tweede punt&lt;/li&gt;
+&lt;/ol&gt;
+</pre>
+
+<h3>Links</h3>
+<p>Met links kun je naar andere pagina's of websites verwijzen:</p>
+<pre>
+&lt;a href="https://www.example.com"&gt;Bezoek Example&lt;/a&gt;
+</pre>
+
+<h3>Afbeeldingen</h3>
+<p>Afbeeldingen voeg je toe met &lt;img&gt;. Alt-tekst is belangrijk voor toegankelijkheid:</p>
+<pre>
+&lt;img src="afbeelding.jpg" alt="Beschrijving van de afbeelding"&gt;
+</pre>
+
+<h2>HTML en opmaak</h2>
+<p>
+HTML zelf bepaalt de <strong>structuur</strong>, maar je kunt ook eenvoudige opmaak toepassen:
+</p>
+<ul>
+    <li><strong>&lt;strong&gt;</strong>: maakt tekst vet</li>
+    <li><strong>&lt;em&gt;</strong>: maakt tekst cursief</li>
+    <li><strong>&lt;br&gt;</strong>: voegt een regelovergang in</li>
+    <li><strong>&lt;hr&gt;</strong>: voegt een horizontale lijn in</li>
+</ul>
+
+<h3>Tips en best practices</h3>
+<ul>
+    <li>Sluit altijd je tags: &lt;p&gt;…&lt;/p&gt;, &lt;h1&gt;…&lt;/h1&gt;</li>
+    <li>Gebruik kleine letters voor tags (standaard in HTML5)</li>
+    <li>Voeg altijd alt-tekst toe bij afbeeldingen voor toegankelijkheid</li>
+    <li>Gebruik commentaar voor jezelf: <code>&lt;!-- Dit is een commentaar --&gt;</code></li>
+</ul>
+<h3>Volgende stappen</h3>
+<p>Deze onderwerpen worden verder uitgelegd in de volgende lessen, maar eerst een paar opdrachten.</p>
+</p>
+<div class=bottom-nav>
+    <a href="../VSC/VSC_setup.html">↤ vorige</a>
+     <a href="../Index.html">Home</a>
+    <a href="HTML_pagina2.html">Volgende ↦</a>
+</div>
+        </div>
+    </main>
+
+    
+    <aside class="sidebar right">
+        <div class="section-title">Ook handig</div>
+        <ul class="list">
+            <li><a href="https://www.w3schools.com/" target="_blank">W3Schools</a></li>
+            <li><a href="https://developer.mozilla.org/nl/" target="_blank">MDN Docs</a></li>
+            <li><a href="https://www.codecademy.com/" target="_blank">Codecademy</a></li>
+        </ul>
+    </aside>
+
+</div>
+
+<footer class="footer">
+    © 2026 Luuk Hoekman · Faas de Jong · Jaap van der Werk
+</footer>
+
+</body>
+</html>
+
+

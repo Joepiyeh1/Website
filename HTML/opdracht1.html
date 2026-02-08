@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>VSC Installatie</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../javascript.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <h1 class="logo">Home</h1>
+    <nav class="nav">
+        <a href="../Index.html">Home</a>
+        <a href="../Account.html">Account</a>
+        <a href="../Contact.html">Contact</a>
+        <a href="../Instellingen.html">Instellingen</a>
+        <a href="../Over ons.html">Over ons</a>
+    </nav>
+    <div class="header-buttons">
+        <button id="toggleSticky">Toggle Sticky</button>
+        <button id="toggleFullWidth">Toggle Full Width</button>
+    </div>
+</header>
+
+<div class="layout">
+
+   <aside class="sidebar">
+
+    <div class="accordion">
+        <div class="accordion-header">
+            <span class="arrow">&#9656;</span>
+            <span>Hardware</span>
+        </div>
+        <div class="accordion-content">
+            <div>Moederbord</div>
+            <div>CPU</div>
+            <div>GPU</div>
+            <div>RAM</div>
+            <div>PSU</div>
+        </div>
+    </div>
+
+     <div class="accordion">
+        <div class="accordion-header">
+            <span class="arrow">&#9656;</span>
+            <span><a href="../VSC/VSC_installatie.html">VSC installeren</a></span>
+        </div>
+        <div class="accordion-content">
+            <div><a href="../VSC/VSC_installatie.html">installeren</a></div>
+            <div><a href="VSC_setup.html">setup</a></div>
+        </div>
+    </div>
+
+    <div class="accordion">
+        <div class="accordion-header">
+            <span class="arrow">&#9656;</span>
+            <span><a href="../HTML/HTML_opbouw.html">Leer HTML/CSS</a></span>
+        </div>
+        <div class="accordion-content">
+            <div><a href="../HTML/HTML_opbouw.html">HTML-opbouw</a></div>
+            <div><a href="../HTML/HTML_pagina2.html">HTML-structuur</a></div>
+            <div><a href="../HTML/HTML_pagina3.html">HTML-betekenis</a></div>
+            <div><a href="../HTML/opdracht1.html">HTML-opdrachten</a></div>
+        </div>
+    </div>
+
+</aside>
+
+
+
+
+
+    <main class="mainpage">
+        <div class="glow g1"></div>
+        <div class="glow g2"></div>
+        <div class="glow g3"></div>
+        <div class="glow g4"></div>
+
+        <div class="hero-card">
+
+            <h1>Quicksheck 1</h1>
+            
+            <form id="multipleChoiceForm1">
+                <div class="question-container">
+                    <div class="question-title">
+                        Wat is de belangrijkste functie van HTML?
+                    </div>
+                    
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" id="option1_form1" name="answer1" value="incorrect">
+                            <label for="option1_form1">Het stylen van een website met kleuren en lettertypes</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="option2_form1" name="answer1" value="correct">
+                            <label for="option2_form1">Het bepalen van de structuur en inhoud van een webpagina</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="option3_form1" name="answer1" value="incorrect">
+                            <label for="option3_form1">Het toevoegen van interactie zoals knoppen en animaties</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="option4_form1" name="answer1" value="incorrect">
+                            <label for="option4_form1">Het opslaan van gegevens van gebruikers</label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Check Answer</button>
+                    <div class="feedback"></div>
+                </div>
+            </form>
+
+<hr style="border: 1px solid rgba(255, 255, 255, 0.2); margin: 40px 0;">
+
+            <h1>Quicksheck 2</h1>
+<form id="multipleChoiceForm2">
+                <div class="question-container">
+                    <div class="question-title">
+                        Wat doet deze code: <code>&lt;_ href="voorbeeld.html"&gt;voorbeeld&lt;_&gt;</code>
+                    </div>
+                    
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" id="option1_form2" name="answer2" value="incorrect">
+                            <label for="option1_form2">Het aanpassen van het lettertype van het woord voorbeeld naar voorbeeld</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="option2_form2" name="answer2" value="incorrect">
+                            <label for="option2_form2">De class voorbeeld wordt gegeven aan voorbeeld</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="option3_form2" name="answer2" value="incorrect">
+                            <label for="option3_form2">Het woord voorbeeld wordt vervangen met voorbeeld</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="option4_form2" name="answer2" value="correct">
+                            <label for="option4_form2">Een link naar het bestand voorbeeld</label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Check Answer</button>
+                    <div class="feedback"></div>
+                </div>
+            </form>
+
+            <hr style="border: 1px solid rgba(255, 255, 255, 0.2); margin: 40px 0;">
+
+            <h1>Quicksheck 3</h1>
+            
+            <form id="fillInForm1">
+                <div class="question-container">
+                    <div class="question-text">
+                        wat mist er op de lege plekken: <code>&lt;_ href="voorbeeld.html"&gt;voorbeeld&lt;_&gt;</code>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="userAnswer1">Your Answer:</label>
+                        <input 
+                            type="text" 
+                            id="userAnswer1" 
+                            name="answer" 
+                            placeholder="Type your answer here..."
+                            autocomplete="off"
+                        >
+                    </div>
+                    
+                    <button type="button" class="hint-btn" id="hintBtn1">Show Hint</button>
+                    <div class="hint" id="hint1">
+                        Hint: Het staat voor het woord anker.
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Check Answer</button>
+                    <div class="feedback" id="fillIn-feedback1"></div>
+                </div>
+            </form>
+
+            <hr style="border: 1px solid rgba(255, 255, 255, 0.2); margin: 40px 0;">
+
+            <h1>Quicksheck 4</h1>
+            
+            <form id="fillInForm2">
+                <div class="question-container">
+                    <div class="question-text">
+                        wat mist er op de lege plek:
+                    </div>
+                     <img src="../afbeeldingen/vraag4.png" alt="voorbeeld" width="200px"> 
+                    
+                    <div class="input-group">
+                        <label for="userAnswer2">Your Answer:</label>
+                        <input 
+                            type="text" 
+                            id="userAnswer2" 
+                            name="answer" 
+                            placeholder="Type your answer here..."
+                            autocomplete="off"
+                        >
+                    </div>
+                    
+                    <button type="button" class="hint-btn" id="hintBtn2">Show Hint</button>
+                    <div class="hint" id="hint2">
+                        Hint: Het staat vooor list item, een onderdeel van een lijst.
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Check Answer</button>
+                    <div class="feedback" id="fillIn-feedback2"></div>
+                </div>
+
+                <hr style="border: 1px solid rgba(255, 255, 255, 0.2); margin: 40px 0;">
+
+            <h1>Quicksheck 5</h1>
+<form id="multipleChoiceForm3">
+                <div class="question-container">
+                    <div class="question-title">
+                        waarom bestaan &lt;strong&gt; en &lt;em&gt;
+                    </div>
+                    
+                    <div class="options">
+                        <div class="option">
+                            <input type="radio" id="option1_form3" name="answer3" value="correct">
+                            <label for="option1_form3">om aan te geven dat de tekst belangrijk is voor screenreaders</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="option2_form3" name="answer3" value="incorrect">
+                            <label for="option2_form3">Om de tekst visueel te benadrukken</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="option3_form3" name="answer3" value="incorrect">
+                            <label for="option3_form3">Het woord voorbeeld wordt vervangen met voorbeeld</label>
+                        </div>
+                        <div class="option">
+                            <input type="radio" id="option4_form3" name="answer3" value="incorrect">
+                            <label for="option4_form3">Een link naar het bestand voorbeeld</label>
+                        </div>
+                    </div>
+            <button type="submit" class="submit-btn">Check Answer</button>
+                    <div class="feedback"></div>
+                </div>
+            </form>
+
+<div class=bottom-nav>
+   <a href="HTML_pagina3.html">↤ vorige</a>
+     <a href="../Index.html">Home</a>
+    <a href="#">Volgende ↦</a>
+</div>
+        </div>
+    </main>
+
+ 
+    <aside class="sidebar right">
+        <div class="section-title">Ook handig</div>
+        <ul class="list">
+            <li><a href="https://www.w3schools.com/" target="_blank">W3Schools</a></li>
+            <li><a href="https://developer.mozilla.org/nl/" target="_blank">MDN Docs</a></li>
+            <li><a href="https://www.codecademy.com/" target="_blank">Codecademy</a></li>
+        </ul>
+    </aside>
+
+</div>
+
+<footer class="footer">
+    © 2026 Luuk Hoekman · Faas de Jong · Jaap van der Werk
+</footer>
+
+</body>
+</html>
+
+

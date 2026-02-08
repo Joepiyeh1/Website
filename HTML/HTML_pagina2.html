@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML-structuur</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <script src="../javascript.js" defer></script>
+</head>
+
+<body>
+
+    
+<header class="header">
+    <h1 class="logo">Home</h1>
+    <nav class="nav">
+        <a href="../Index.html">Home</a>
+        <a href="../Account.html">Account</a>
+        <a href="../Contact.html">Contact</a>
+        <a href="../Instellingen.html">Instellingen</a>
+        <a href="../Over ons.html">Over ons</a>
+    </nav>
+    <div class="header-buttons">
+        <button id="toggleSticky">Toggle Sticky</button>
+        <button id="toggleFullWidth">Toggle Full Width</button>
+    </div>
+</header>
+
+<div class="layout">
+
+    
+   <aside class="sidebar">
+
+    <div class="accordion">
+        <div class="accordion-header">
+            <span class="arrow">&#9656;</span>
+            <span>Hardware</span>
+        </div>
+        <div class="accordion-content">
+            <div>Moederbord</div>
+            <div>CPU</div>
+            <div>GPU</div>
+            <div>RAM</div>
+            <div>PSU</div>
+        </div>
+    </div>
+
+     <div class="accordion">
+        <div class="accordion-header">
+            <span class="arrow">&#9656;</span>
+            <span><a href="../VSC/VSC_installatie.html">VSC installeren</a></span>
+        </div>
+        <div class="accordion-content">
+            <div><a href="../VSC/VSC_installatie.html">installeren</a></div>
+            <div><a href="VSC_setup.html">setup</a></div>
+        </div>
+    </div>
+
+    <div class="accordion">
+        <div class="accordion-header">
+            <span class="arrow">&#9656;</span>
+            <span><a href="../HTML/HTML_opbouw.html">Leer HTML/CSS</a></span>
+        </div>
+        <div class="accordion-content">
+            <div><a href="../HTML/HTML_opbouw.html">HTML-opbouw</a></div>
+            <div><a href="../HTML/HTML_pagina2.html">HTML-structuur</a></div>
+            <div><a href="../HTML/HTML_pagina3.html">HTML-betekenis</a></div>
+            <div><a href="../HTML/opdracht1.html">HTML-opdrachten</a></div>
+        </div>
+    </div>
+
+</aside>
+
+
+
+
+
+    <main class="mainpage">
+        <div class="glow g1"></div>
+        <div class="glow g2"></div>
+        <div class="glow g3"></div>
+        <div class="glow g4"></div>
+
+        <div class="hero-card">
+
+<h1>Waarom HTML-structuur essentieel is</h1>
+
+    <p>
+        HTML is ontworpen om informatie <strong>betekenis</strong> te geven, niet om deze er mooi uit te laten zien.
+        Dit is een bewuste keuze geweest bij het ontstaan van het web. Computers moeten namelijk niet alleen tekst
+        tonen, maar ook begrijpen wat die tekst voorstelt.
+    </p>
+
+    <h2>Waarom koppen hiërarchisch zijn</h2>
+
+    <p>
+        Koppen werken met niveaus (<strong>&lt;h1&gt;</strong> tot <strong>&lt;h6&gt;</strong>) omdat informatie
+        bijna altijd een hiërarchie heeft. Mensen lezen pagina’s niet van boven naar beneden, maar scannen eerst
+        de koppen. Browsers en zoekmachines doen precies hetzelfde.
+    </p>
+
+    <p>
+        Als je meerdere <strong>&lt;h1&gt;</strong>-koppen gebruikt, kan dat verwarrend zijn voor zoekmachines.
+        Ze weten dan niet wat het hoofdonderwerp van de pagina is. Daarom is één duidelijke hoofdtitel logisch
+        en functioneel.
+    </p>
+
+    <h2>Waarom paragrafen verplicht lijken</h2>
+
+    <p>
+        Tekst zonder paragrafen bestaat technisch gezien wel, maar is slecht leesbaar.
+        Het <strong>&lt;p&gt;</strong>-element vertelt de browser waar een gedachte eindigt.
+        Zonder paragrafen kan een screenreader geen natuurlijke pauzes maken, wat de tekst
+        moeilijk te volgen maakt voor slechtzienden.
+    </p>
+
+    <h2>Waarom lijsten geen gewone tekst zijn</h2>
+
+    <p>
+        Lijsten zijn aparte HTML-elementen omdat ze een andere betekenis hebben dan gewone tekst.
+        Een <strong>&lt;ul&gt;</strong> geeft aan dat items bij elkaar horen, maar geen vaste volgorde hebben.
+        Een <strong>&lt;ol&gt;</strong> laat juist zien dat de volgorde essentieel is.
+    </p>
+
+    <p>
+        Als je stappen als losse paragrafen zou schrijven, kan een browser of hulpmiddel
+        niet herkennen dat het om een proces gaat. Door lijsten te gebruiken, maak je de
+        bedoeling van de tekst expliciet.
+    </p>
+
+    <h2>Waarom links het web laten werken</h2>
+
+    <p>
+        Het web is gebaseerd op het idee van hypertext: tekst die verwijst naar andere tekst.
+        Het <strong>&lt;a&gt;</strong>-element bestaat om relaties tussen pagina’s vast te leggen.
+        Zonder links zou een website een los document zijn in plaats van onderdeel van een netwerk.
+    </p>
+
+    <h2>Waarom alt-tekst verplicht voelt</h2>
+
+    <p>
+        Afbeeldingen zijn visueel, maar computers zien alleen bestanden.
+        De <strong>alt-tekst</strong> beschrijft de functie van een afbeelding.
+        Zonder alt-tekst is belangrijke informatie onzichtbaar voor gebruikers
+        die afhankelijk zijn van screenreaders.
+    </p>
+
+    <hr>
+
+    <p>
+        HTML is dus niet willekeurig opgebouwd.
+        Elk element bestaat om informatie begrijpelijk te maken voor zowel mensen
+        als machines. Dat is de reden dat correcte structuur belangrijker is
+        dan uiterlijk.
+    </p>
+    </p>
+<div class=bottom-nav>
+    <a href="HTML_opbouw.html">↤ vorige</a>
+     <a href="../Index.html">Home</a>
+    <a href="HTML_pagina3.html">Volgende ↦</a>
+</div>
+        </div>
+    </main>
+
+    
+    <aside class="sidebar right">
+        <div class="section-title">Ook handig</div>
+        <ul class="list">
+            <li><a href="https://www.w3schools.com/" target="_blank">W3Schools</a></li>
+            <li><a href="https://developer.mozilla.org/nl/" target="_blank">MDN Docs</a></li>
+            <li><a href="https://www.codecademy.com/" target="_blank">Codecademy</a></li>
+        </ul>
+    </aside>
+
+</div>
+
+<footer class="footer">
+    © 2026 Luuk Hoekman · Faas de Jong · Jaap van der Werk
+</footer>
+
+</body>
+</html>
+
+
